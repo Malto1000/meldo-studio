@@ -1,0 +1,20 @@
+# En-têtes Meldo. — Cloudflare Pages
+# À placer à la RACINE du dossier déployé (à côté de index.html).
+# Cloudflare Pages lit ce fichier au moment du déploiement (wrangler ou glisser-déposer).
+# Un fichier _headers présent seulement dans le manifeste d'un envoi direct est ignoré.
+
+/*
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self' https://api.web3forms.com; upgrade-insecure-requests; script-src 'self' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw=' 'sha256-0m60w40GV80YWyOA67JHn4VRzvU0zOYLugDdT9nClUQ=' 'sha256-riitXBKGtl5y5ccA7GF6ccqJuwEVP5tm8j0ff/fbw9U='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; media-src 'self' blob:; worker-src 'self' blob:; connect-src 'self' https://api.web3forms.com; frame-src 'none'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), interest-cohort=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Cross-Origin-Opener-Policy: same-origin
+
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/logo/*
+  Cache-Control: public, max-age=86400
+/assets/img/*
+  Cache-Control: public, max-age=86400
